@@ -5,6 +5,11 @@
 
 <img width="846" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-creative-coding/assets/43402897/83b5c929-09d9-445f-94d2-1cb53660157c">
 
+Ik heb ervoor gekozen om het eerste design te maken. Het tweede design was niet mogelijk om binnen een week te maken.
+
+## Bouwen
+Ik ben de bouwfase begonnen met het opzetten van benodigde html elementen. Deze bestaat uit 2 images en een heading. De images moeten als het ware over elkaar heen liggen om ervoor te zorgen dat de galaxy image naar het midden gaat en de wormhole image vanuit datzelfde punt naar buiten vergroot. Dit heb ik gedaan met een `position: absolute`.
+
 
 
 
