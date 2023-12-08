@@ -12,5 +12,25 @@ Ik ben de bouwfase begonnen met het opzetten van benodigde html elementen. Deze 
 
 Deze programming spike kreeg ik als prompt een scroll animation, daarom gebruik ik de GSAP ScrollTrigger plugin. Deze kijkt naar waar de user zich bevindt op de website op het gebied van scrollen. Vervolgens kan ik hier animaties aan hangen, zodat bijvoorbeeld de wormhole pas in beeld komt nadat de galaxy weg is. Ook kan ik de heading pas laten zien als de wormhole een scale heeft van 7.
 
+```javascript
+let rotate = gsap
+        .timeline({
+            scrollTrigger: {
+                trigger: ".galaxy",
+                pin: true,
+                scrub: 1,
+                start: "top top",
+                end: "+=2500",
+                // markers: true,
+            },
+        })
+        .to(".galaxy img", {
+            rotation: 360,
+            duration: 1,
+            ease: "none",
+            scale: 0,
+        })
+```
+
 
 
