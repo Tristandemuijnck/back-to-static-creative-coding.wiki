@@ -10,7 +10,7 @@ Ik heb ervoor gekozen om het eerste design te maken. Het tweede design was niet 
 ## Bouwen
 Ik ben de bouwfase begonnen met het opzetten van benodigde html elementen. Deze bestaat uit 2 images en een heading. De images moeten als het ware over elkaar heen liggen om ervoor te zorgen dat de galaxy image naar het midden gaat en de wormhole image vanuit datzelfde punt naar buiten vergroot. Dit heb ik gedaan met een `position: absolute`.
 
-
+Deze programming spike kreeg ik als prompt een scroll animation, daarom gebruik ik de GSAP ScrollTrigger plugin. Deze kijkt naar waar de user zich bevindt op de website op het gebied van scrollen. Vervolgens kan ik hier animaties aan hangen, zodat bijvoorbeeld de wormhole pas in beeld komt nadat de galaxy weg is. Ook kan ik de heading pas laten zien als de wormhole een scale heeft van 7.
 
 
 
