@@ -36,5 +36,8 @@ let rotate = gsap
 # Programming spike #3
 <img width="700" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-creative-coding/assets/43402897/a5e2b38f-f2a6-4147-9d4e-5cbc06754317">
 
+<img width="640" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-creative-coding/assets/43402897/24272847-39eb-4ee0-aeb3-9d8a37d9ce8c">
+
+
 
 
